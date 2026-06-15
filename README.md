@@ -1,18 +1,6 @@
 # mobilewright-agent-verify
 
-**Clone this to reproduce, on your own device, the before/after speed numbers
-from the mobilecli on-device-agent PR.** It's self-contained — no app of ours to
-install, no proprietary code.
-
-It ships a tiny generic Android app (a counter button, a text field, a list) and
-a benchmark that drives it through the mobilecli WebSocket server, measured
-against **both backends**:
-
-- **adb** (the current per-command path) — `MOBILECLI_DISABLE_AGENT=1`
-- **agent** (the PR's persistent on-device agent) — default
-
-The same test app and the same benchmark are used for both — only the server's
-backend changes.
+Clone this to reproduce, on your own device, the before/after speed numbers from the mobilecli on-device-agent PR ([PR Link](PR_LINK)).
 
 ## Prerequisites
 
