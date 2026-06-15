@@ -1,4 +1,4 @@
-# mobilewright-agent-verify
+# Mobilewright Agent Verify
 
 Clone this to reproduce, on your own device, the before/after speed numbers from the mobilecli on-device-agent PR ([PR Link](PR_LINK)).
 
