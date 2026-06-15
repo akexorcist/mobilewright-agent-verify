@@ -1,0 +1,11 @@
+{
+  "name": "mobilewright-agent-verify-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobilewright test + benchmark for verifying the mobilecli on-device agent",
+  "scripts": {
+    "setup": "node setup.mjs",
+    "test": "playwright test --config=mobilewright.config.ts"
+  }
+}
